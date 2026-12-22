@@ -17,7 +17,10 @@ footer { margin-top: 44px; color: var(--muted); font-size: 15px; }
 main.wide { max-width: 900px; text-align: center; }
 .hero { display: block; width: 100%; height: auto; border-radius: 12px; margin: 0 0 28px; border: 1px solid var(--line); }
 p.lede { max-width: 600px; margin: 0 auto 26px; }
-.soon { display: inline-block; padding: 10px 20px; border-radius: 12px; border: 1px solid var(--line); background: var(--panel); color: var(--fg); font-weight: 600; font-size: 16px; }
+.store { display: inline-flex; align-items: center; gap: 10px; padding: 11px 22px; border-radius: 12px; background: #fff; color: #000; text-decoration: none; font-weight: 600; font-size: 17px; line-height: 1.2; text-align: left; }
+.store small { display: block; font-weight: 400; font-size: 12px; }
+.store svg { width: 26px; height: 26px; flex: none; }
+.store:hover, .store:focus-visible { background: var(--accent); }
 .free { max-width: 600px; margin: 18px auto 0; color: var(--muted); }
 .free strong { color: var(--fg); }
 .facts { list-style: none; padding: 0; margin: 30px auto; max-width: 640px; text-align: left; }
